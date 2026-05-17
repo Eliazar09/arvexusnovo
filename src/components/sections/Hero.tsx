@@ -44,9 +44,9 @@ export function Hero() {
   return (
     <section
       className="relative min-h-[100dvh] flex flex-col justify-center items-center overflow-hidden bg-ink"
-      aria-label="Seção principal"
+      aria-label="Hero section"
     >
-      {/* LineWaves — fundo WebGL */}
+      {/* LineWaves — WebGL background */}
       <div aria-hidden="true" className="absolute inset-0 z-0">
         <LineWaves
           speed={0.3}
@@ -90,26 +90,26 @@ export function Hero() {
             />
           </div>
 
-          {/* AUTOMAÇÃO */}
+          {/* AUTOMATION */}
           <div
             className="flex flex-wrap gap-x-[0.15em] justify-center"
             style={{ fontSize: 'clamp(2.4rem, 6.5vw, 5.6rem)' }}
           >
             <HeroWord
-              word="AUTOMAÇÃO"
+              word="AUTOMATION"
               delay={0.3}
               className="font-display font-light"
               style={{ color: '#f5f3ee' }}
             />
           </div>
 
-          {/* SISTEMAS */}
+          {/* SYSTEMS */}
           <div
             className="flex flex-wrap gap-x-[0.15em] justify-center"
             style={{ fontSize: 'clamp(3rem, 9vw, 7.5rem)' }}
           >
             <HeroWord
-              word="SISTEMAS"
+              word="SYSTEMS"
               delay={0.4}
               className="font-mono font-medium"
               style={{
@@ -120,14 +120,14 @@ export function Hero() {
             />
           </div>
 
-          {/* que vendem. */}
+          {/* that sell. */}
           <div
             className="flex flex-wrap gap-x-[0.22em] mt-2 justify-center"
             style={{ fontSize: 'clamp(2rem, 5vw, 4.2rem)' }}
           >
-            <HeroWord word="que" delay={0.5} className="font-display font-light text-paper" />
+            <HeroWord word="that" delay={0.5} className="font-display font-light text-paper" />
             <HeroWord
-              word="vendem."
+              word="get results."
               delay={0.58}
               className="font-display font-extrabold"
               style={{ color: '#e63946' }}
@@ -135,7 +135,7 @@ export function Hero() {
           </div>
         </h1>
 
-        {/* Linha de apoio */}
+        {/* Support line */}
         <motion.div
           className="flex flex-wrap gap-x-[0.22em] justify-center mb-8"
           style={{ fontSize: 'clamp(1rem, 1.6vw, 1.2rem)' }}
@@ -143,7 +143,7 @@ export function Hero() {
           animate={{ opacity: 1 }}
           transition={{ delay: 0.85, duration: 0.8 }}
         >
-          {['Construídos', 'com', 'cuidado', 'obsessivo.'].map((w, i) => (
+          {['Built', 'with', 'obsessive', 'care.'].map((w, i) => (
             <HeroWord
               key={w}
               word={w}
@@ -153,7 +153,7 @@ export function Hero() {
           ))}
         </motion.div>
 
-        {/* Subtítulo */}
+        {/* Subtitle */}
         <motion.p
           initial={{ opacity: 0, y: 14 }}
           animate={{ opacity: 1, y: 0 }}
@@ -161,8 +161,8 @@ export function Hero() {
           className="font-display font-light text-paper-dim leading-relaxed mb-14 max-w-[44ch]"
           style={{ fontSize: 'clamp(1.05rem, 1.6vw, 1.3rem)' }}
         >
-          Sites profissionais, automação inteligente e sistemas web
-          entregados com padrão premium em Boa Vista — RR.
+          Professional websites, intelligent automation, and web systems
+          delivered to a premium standard — anywhere in the US.
         </motion.p>
 
         {/* CTAs */}
@@ -177,9 +177,9 @@ export function Hero() {
               href="/contato"
               className="inline-flex items-center gap-3 font-mono text-sm uppercase tracking-widest bg-red text-paper px-12 py-5 hover:bg-red-deep transition-colors duration-300 active:scale-[0.98]"
               style={{ boxShadow: '0 0 48px rgb(230 57 70 / 0.35), 0 4px 24px rgb(0 0 0 / 0.4)' }}
-              data-cursor-label="agendar"
+              data-cursor-label="schedule"
             >
-              Agendar conversa
+              Schedule a call
               <ArrowRight size={15} />
             </Link>
           </MagneticLink>
@@ -188,12 +188,12 @@ export function Hero() {
             href="/projetos"
             className="group inline-flex items-center gap-2 font-mono text-xs uppercase tracking-widest text-paper-soft hover:text-paper transition-colors duration-300"
           >
-            Ver projetos
+            View projects
             <span className="block w-0 h-px bg-paper group-hover:w-8 transition-all duration-500" />
           </Link>
         </motion.div>
 
-        {/* Prova social — números */}
+        {/* Social proof — numbers */}
         <motion.div
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
@@ -201,9 +201,9 @@ export function Hero() {
           className="flex flex-wrap items-center justify-center gap-x-8 gap-y-3 mt-10"
         >
           {[
-            { num: '+30',   label: 'projetos entregues' },
-            { num: '100%',  label: 'aprovação na entrega' },
-            { num: '1–5',   label: 'dias para ter seu site' },
+            { num: '+30',   label: 'projects delivered' },
+            { num: '100%',  label: 'client approval rate' },
+            { num: '1–5',   label: 'days to your new site' },
           ].map(({ num, label }) => (
             <div key={label} className="flex items-center gap-2.5">
               <span className="font-display font-extrabold text-red text-xl leading-none">{num}</span>
@@ -222,7 +222,7 @@ export function Hero() {
         aria-hidden="true"
       >
         <div className="w-px h-10 bg-paper-soft/40" style={{ animation: 'scroll-pulse 2s ease-in-out infinite' }} />
-        <span className="section-label text-paper-soft/40 text-[9px]">ROLE</span>
+        <span className="section-label text-paper-soft/40 text-[9px]">SCROLL</span>
       </motion.div>
     </section>
   );

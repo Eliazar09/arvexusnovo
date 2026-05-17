@@ -6,9 +6,9 @@ import { MagneticLink } from '@/components/primitives/MagneticLink';
 import ServicosMenuClient from './ServicosMenuClient';
 
 export const metadata: Metadata = {
-  title: 'Serviços',
+  title: 'Services',
   description:
-    'Sites em 1–5 dias, sistemas web personalizados e automação via WhatsApp. Três serviços, um padrão de execução.',
+    'Websites in 1–5 days, custom web systems, and WhatsApp automation. Three services, one standard of execution.',
 };
 
 export default function ServicosPage() {
@@ -31,7 +31,7 @@ export default function ServicosPage() {
         <ServicosMenuClient items={menuItems} />
       </div>
 
-      {/* Detalhe de cada serviço */}
+      {/* Each service detail */}
       <div className="border-t border-white/[0.06]">
         {services.map((service, i) => (
           <section
@@ -41,7 +41,7 @@ export default function ServicosPage() {
           >
             <div className="container">
               <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
-                {/* Número */}
+                {/* Number */}
                 <div className="lg:col-span-1">
                   <Reveal>
                     <span className="font-display font-light text-paper/[0.06] leading-none select-none hidden lg:block"
@@ -53,7 +53,7 @@ export default function ServicosPage() {
                   </Reveal>
                 </div>
 
-                {/* Conteúdo */}
+                {/* Content */}
                 <div className="lg:col-span-5">
                   <Reveal>
                     <h2
@@ -75,16 +75,16 @@ export default function ServicosPage() {
                         href={`/servicos/${service.slug}`}
                         className="inline-flex items-center gap-2 font-mono text-xs uppercase tracking-widest bg-red text-paper px-6 py-3 hover:bg-red-deep transition-colors duration-300"
                       >
-                        Ver planos e preços →
+                        View plans & pricing →
                       </Link>
                     </MagneticLink>
                   </Reveal>
                 </div>
 
-                {/* Entregáveis */}
+                {/* Deliverables */}
                 <div className="lg:col-span-6">
                   <Reveal delay={0.1}>
-                    <p className="section-label mb-6">O QUE INCLUI</p>
+                    <p className="section-label mb-6">WHAT&apos;S INCLUDED</p>
                     <ul className="flex flex-col gap-3">
                       {service.deliverables.map((d) => (
                         <li key={d} className="flex items-center gap-3 font-sans text-sm text-paper-dim">
@@ -106,12 +106,12 @@ export default function ServicosPage() {
         <div className="container text-center">
           <Reveal>
             <h2 className="font-display font-light text-paper mb-8" style={{ fontSize: 'var(--fs-h2)' }}>
-              Não sabe por onde começar?
+              {"Not sure where to start?"}
             </h2>
           </Reveal>
           <Reveal delay={0.1}>
             <p className="font-sans text-paper-dim mb-10 max-w-[48ch] mx-auto">
-              Agende uma conversa gratuita. Em 30 minutos entendemos seu negócio e indicamos o melhor ponto de partida.
+              Schedule a free call. In 30 minutes we understand your business and point you to the best starting point.
             </p>
           </Reveal>
           <Reveal delay={0.2}>
@@ -120,7 +120,7 @@ export default function ServicosPage() {
                 href="/contato"
                 className="inline-flex items-center gap-3 font-mono text-sm uppercase tracking-widest bg-red text-paper px-8 py-4 hover:bg-red-deep transition-colors duration-300"
               >
-                Agendar conversa →
+                Schedule a call →
               </Link>
             </MagneticLink>
           </Reveal>

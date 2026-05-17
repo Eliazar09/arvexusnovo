@@ -3,23 +3,23 @@ import { Reveal } from '@/components/primitives/RevealText';
 const steps = [
   {
     number: '01',
-    title: 'Descobrir',
-    description: 'Briefing detalhado, alinhamento de escopo e pesquisa. Entendemos o seu negócio antes de escrever uma linha de código.',
-    duration: '~ 1 dia',
+    title: 'Discover',
+    description: 'Detailed briefing, scope alignment, and research. We understand your business before writing a single line of code.',
+    duration: '~ 1 day',
     align: 'left',
   },
   {
     number: '02',
-    title: 'Construir',
-    description: 'Design, desenvolvimento e testes. Você acompanha o progresso em tempo real e aprova cada etapa.',
-    duration: '~ 3 dias',
+    title: 'Build',
+    description: 'Design, development, and testing. You follow progress in real time and approve each stage.',
+    duration: '~ 3 days',
     align: 'right',
   },
   {
     number: '03',
-    title: 'Lançar',
-    description: 'Deploy, verificação de segurança, correção de bugs e pré-visualização para aprovação final. Só vai ao ar quando estiver perfeito.',
-    duration: '~ 1 dia',
+    title: 'Launch',
+    description: 'Deployment, security checks, bug fixes, and a preview for final approval. It only goes live when it is perfect.',
+    duration: '~ 1 day',
     align: 'left',
   },
 ];
@@ -30,7 +30,7 @@ export function Process() {
       <div className="container">
         <div className="mb-16">
           <Reveal>
-            <p className="section-label mb-4">05 / PROCESSO</p>
+            <p className="section-label mb-4">05 / PROCESS</p>
           </Reveal>
           <Reveal delay={0.1}>
             <h2
@@ -38,7 +38,7 @@ export function Process() {
               id="process-title"
               style={{ fontSize: 'var(--fs-h2)' }}
             >
-              Como trabalhamos.
+              How we work.
             </h2>
           </Reveal>
         </div>
@@ -51,7 +51,7 @@ export function Process() {
                   step.align === 'right' ? 'md:text-right' : ''
                 }`}
               >
-                {/* Número gigante outline */}
+                {/* Giant outline number */}
                 <div
                   className={`md:col-span-4 flex ${
                     step.align === 'right' ? 'md:justify-end md:order-2' : 'md:justify-start'
@@ -70,7 +70,7 @@ export function Process() {
                   </span>
                 </div>
 
-                {/* Conteúdo */}
+                {/* Content */}
                 <div
                   className={`md:col-span-8 flex flex-col justify-center gap-4 ${
                     step.align === 'right' ? 'md:order-1' : ''

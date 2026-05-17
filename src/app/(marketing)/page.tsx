@@ -7,7 +7,7 @@ import { ServicesFlow } from '@/components/sections/ServicesFlow';
 import { ProjectsGrid } from '@/components/sections/ProjectsGrid';
 import { LogoStrip } from '@/components/sections/LogoStrip';
 
-// Lazy — carregam só quando chegam na viewport
+// Lazy — load only when they reach the viewport
 const BenefitsSection   = dynamic(() => import('@/components/sections/BenefitsSection').then(m => ({ default: m.BenefitsSection })));
 const StackSection      = dynamic(() => import('@/components/sections/StackSection').then(m => ({ default: m.StackSection })));
 const ComparisonSection = dynamic(() => import('@/components/sections/ComparisonSection').then(m => ({ default: m.ComparisonSection })));
@@ -25,16 +25,16 @@ const CircularRevealHeading = dynamic(
 
 
 export const metadata: Metadata = {
-  title: 'Arvex Agency — Sites, Sistemas e Automação',
+  title: 'Arvex Agency — Websites, Systems & Automation',
   description:
-    'Boutique de tecnologia e criação em Boa Vista–RR. Sites em 1–5 dias, sistemas web e automação WhatsApp sob medida.',
+    'Technology & design boutique based in Miami, FL. Websites in 1–5 days, custom web systems, and WhatsApp automation.',
 };
 
 const CRH_ITEMS = [
-  { text: 'SITES PREMIUM', image: '/projects/toka-restaurante.png' },
-  { text: 'AUTOMAÇÃO',     image: '/projects/financa-br.png'       },
-  { text: 'SISTEMAS WEB',  image: '/projects/hospital-vet.png'     },
-  { text: 'RESULTADOS',    image: '/projects/nova-store.png'       },
+  { text: 'PREMIUM SITES', image: '/projects/toka-restaurante.png' },
+  { text: 'AUTOMATION',    image: '/projects/financa-br.png'       },
+  { text: 'WEB SYSTEMS',   image: '/projects/hospital-vet.png'     },
+  { text: 'RESULTS',       image: '/projects/nova-store.png'       },
 ];
 
 export default function HomePage() {
@@ -45,25 +45,25 @@ export default function HomePage() {
       <ServicesRibbon />
       <Manifesto />
 
-      {/* CircularRevealHeading — hover para ver projetos (hidden on mobile) */}
-      <section className="hidden md:block section border-b border-white/[0.06]" aria-label="Serviços em destaque">
+      {/* CircularRevealHeading — hover to preview projects (hidden on mobile) */}
+      <section className="hidden md:block section border-b border-white/[0.06]" aria-label="Featured services">
         <div className="container">
           <div className="flex flex-col lg:flex-row items-center gap-12 lg:gap-20">
             <div className="flex-1">
-              <p className="section-label mb-6">03 / ESPECIALIDADES</p>
+              <p className="section-label mb-6">03 / SPECIALTIES</p>
               <h2
                 className="font-display font-light text-paper leading-tight"
                 style={{ fontSize: 'var(--fs-h2)' }}
               >
-                Cada projeto,<br />
-                <span style={{ color: 'rgb(var(--red))' }}>uma entrega.</span>
+                Every project,<br />
+                <span style={{ color: 'rgb(var(--red))' }}>a real delivery.</span>
               </h2>
               <p className="font-sans text-paper-dim mt-6 max-w-[38ch]" style={{ fontSize: 'var(--fs-lead)' }}>
-                <span className="hidden md:inline">Passe o mouse sobre as especialidades para ver exemplos reais do nosso trabalho.</span>
-                <span className="md:hidden">Toque nas especialidades para ver exemplos reais do nosso trabalho.</span>
+                <span className="hidden md:inline">Hover over the specialties to see real examples of our work.</span>
+                <span className="md:hidden">Tap the specialties to see real examples of our work.</span>
               </p>
             </div>
-            {/* Wrapper responsivo */}
+            {/* Responsive wrapper */}
             <div className="flex justify-center w-[298px] h-[298px] sm:w-[374px] sm:h-[374px] lg:w-[480px] lg:h-[480px] overflow-hidden shrink-0">
               <div className="scale-[0.62] sm:scale-[0.78] lg:scale-100 origin-top-left shrink-0">
                 <CircularRevealHeading

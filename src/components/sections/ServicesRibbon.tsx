@@ -3,8 +3,8 @@
 import { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 
-const row1 = ['Sites', 'Sistemas Web', 'Automação', 'Boa Vista – RR'];
-const row2 = ['1–5 dias úteis', 'Design exclusivo', 'Mobile-first', 'SEO incluído', 'Suporte pós-entrega'];
+const row1 = ['Websites', 'Web Systems', 'Automation', 'Miami, FL'];
+const row2 = ['1–5 business days', 'Custom design', 'Mobile-first', 'SEO included', 'Post-launch support'];
 
 function Ticker({
   items,

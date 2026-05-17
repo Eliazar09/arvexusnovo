@@ -5,7 +5,7 @@ import { testimonials } from '@/content/testimonials';
 function TestimonialCard({ t }: { t: typeof testimonials[0] }) {
   return (
     <div className="flex-shrink-0 w-[360px] border border-white/[0.06] p-8 mx-4 flex flex-col gap-5 bg-ink-2/40">
-      {/* Resultado em destaque */}
+      {/* Highlighted result */}
       <div
         className="inline-flex items-center gap-2 px-3 py-1.5 border self-start"
         style={{ borderColor: `${t.color}30`, background: `${t.color}0a` }}
@@ -16,13 +16,13 @@ function TestimonialCard({ t }: { t: typeof testimonials[0] }) {
         </span>
       </div>
 
-      {/* Texto */}
+      {/* Quote */}
       <p className="font-sans text-sm text-paper-dim leading-relaxed flex-1">
         &ldquo;{t.quote}&rdquo;
       </p>
 
-      {/* Rating — 5 traços */}
-      <div className="flex gap-1.5" aria-label={`Avaliação: ${t.rating} de 5`}>
+      {/* Rating — 5 bars */}
+      <div className="flex gap-1.5" aria-label={`Rating: ${t.rating} out of 5`}>
         {Array.from({ length: 5 }).map((_, i) => (
           <span
             key={i}
@@ -32,7 +32,7 @@ function TestimonialCard({ t }: { t: typeof testimonials[0] }) {
         ))}
       </div>
 
-      {/* Autor */}
+      {/* Author */}
       <div className="flex items-center gap-3 border-t border-white/[0.07] pt-5">
         <div
           className="w-10 h-10 rounded-full flex items-center justify-center shrink-0 font-mono text-[11px] font-bold"
@@ -64,7 +64,7 @@ export function Testimonials() {
     <section className="section border-b border-white/[0.06] overflow-hidden" aria-labelledby="testimonials-title">
       <div className="container mb-12">
         <Reveal>
-          <p className="section-label mb-4">06 / O QUE DIZEM</p>
+          <p className="section-label mb-4">06 / WHAT THEY SAY</p>
         </Reveal>
         <Reveal delay={0.1}>
           <h2
@@ -72,14 +72,14 @@ export function Testimonials() {
             id="testimonials-title"
             style={{ fontSize: 'var(--fs-h2)' }}
           >
-            Quem investiu,
+            Those who invested
             <br />
-            <em className="italic text-paper-dim">viu resultado.</em>
+            <em className="italic text-paper-dim">saw results.</em>
           </h2>
         </Reveal>
         <Reveal delay={0.18}>
           <p className="font-sans text-paper-dim mt-4 max-w-[48ch]" style={{ fontSize: 'var(--fs-lead)' }}>
-            Resultados reais de clientes de Boa Vista e do Brasil.
+            Real results from real clients across the US and beyond.
           </p>
         </Reveal>
       </div>

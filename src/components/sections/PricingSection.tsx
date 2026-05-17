@@ -9,56 +9,56 @@ import { CheckCheck, Wrench, Zap, LayoutDashboard } from 'lucide-react';
 const plans = [
   {
     id: 'manutencao',
-    name: 'Manutenção de Site',
-    tagline: 'Já tem site e precisa corrigir, atualizar ou melhorar algo? A gente cuida.',
-    price: 250,
-    period: '/mês',
-    cta: 'Contratar manutenção',
+    name: 'Site Maintenance',
+    tagline: 'Already have a site and need fixes, updates, or improvements? We handle it.',
+    price: 45,
+    period: '/mo',
+    cta: 'Get maintenance',
     popular: false,
     Icon: Wrench,
     features: [
-      'Correções e ajustes no site existente',
-      'Backup semanal automático',
-      'Atualizações de segurança',
-      'Monitoramento de uptime 24/7',
-      '1 alteração de conteúdo por mês',
-      'Suporte via WhatsApp',
+      'Fixes and adjustments to your existing site',
+      'Weekly automatic backups',
+      'Security updates',
+      '24/7 uptime monitoring',
+      '1 content update per month',
+      'WhatsApp support',
     ],
   },
   {
     id: 'automacao',
-    name: 'Automação',
-    tagline: 'WhatsApp e fluxos inteligentes que trabalham enquanto você dorme.',
-    price: 499,
-    period: '/mês',
-    cta: 'Automatizar agora',
+    name: 'Automation',
+    tagline: 'WhatsApp flows and intelligent automations that work while you sleep.',
+    price: 90,
+    period: '/mo',
+    cta: 'Automate now',
     popular: true,
     Icon: Zap,
     features: [
-      'Atendimento automático no WhatsApp',
-      'Fluxos de mensagens personalizados',
-      'Confirmação de agendamentos',
-      'Notificações automáticas',
-      'Integração com seu sistema atual',
-      'Relatório mensal de resultados',
+      'Automatic WhatsApp responses',
+      'Custom message flows',
+      'Booking confirmations',
+      'Automatic notifications',
+      'Integration with your current system',
+      'Monthly results report',
     ],
   },
   {
     id: 'automacao-crm',
-    name: 'Automação + CRM',
-    tagline: 'Automação completa com painel de controle e gestão de clientes integrados.',
-    price: 699,
-    period: '/mês',
-    cta: 'Quero o completo',
+    name: 'Automation + CRM',
+    tagline: 'Full automation with a control panel and integrated client management.',
+    price: 127,
+    period: '/mo',
+    cta: 'Get the full package',
     popular: false,
     Icon: LayoutDashboard,
     features: [
-      'Tudo do plano Automação',
-      'CRM integrado ao WhatsApp',
-      'Dashboard de métricas em tempo real',
-      'Gestão de leads e funil de vendas',
-      'Relatórios avançados mensais',
-      'Onboarding e treinamento incluso',
+      'Everything in the Automation plan',
+      'CRM integrated with WhatsApp',
+      'Real-time metrics dashboard',
+      'Lead management and sales funnel',
+      'Advanced monthly reports',
+      'Onboarding and training included',
     ],
   },
 ];
@@ -87,7 +87,7 @@ function PlanCard({ plan, index }: { plan: typeof plans[0]; index: number }) {
       {/* Popular badge */}
       {plan.popular && (
         <span className="absolute -top-[13px] left-6 font-mono text-[9px] uppercase tracking-[0.18em] bg-red text-paper px-3 py-1">
-          Mais popular
+          Most popular
         </span>
       )}
 
@@ -107,14 +107,14 @@ function PlanCard({ plan, index }: { plan: typeof plans[0]; index: number }) {
         {/* Price */}
         <div className="mb-1">
           <div className="flex items-baseline gap-1">
-            <span className="font-mono text-sm text-paper-soft/45 leading-none">R$</span>
+            <span className="font-mono text-sm text-paper-soft/45 leading-none">$</span>
             <span
               className="font-display font-extrabold text-paper leading-none"
               style={{ fontSize: 'clamp(3rem, 5vw, 4rem)' }}
             >
               <NumberFlow
                 value={plan.price}
-                locales="pt-BR"
+                locales="en-US"
                 format={{ useGrouping: true }}
               />
             </span>
@@ -148,7 +148,7 @@ function PlanCard({ plan, index }: { plan: typeof plans[0]; index: number }) {
         {/* Feature list */}
         <div className="border-t border-white/[0.06] pt-7">
           <p className="font-mono text-[9px] uppercase tracking-[0.16em] text-paper-soft/35 mb-5">
-            O que está incluso
+            {"What's included"}
           </p>
           <ul className="flex flex-col gap-3.5">
             {plan.features.map((feature, i) => (
@@ -176,7 +176,7 @@ export function PricingSection() {
   const inView = useInView(headRef, { once: true, margin: '-10% 0px' });
 
   return (
-    <section className="section border-b border-white/[0.06]" aria-label="Preços">
+    <section className="section border-b border-white/[0.06]" aria-label="Pricing">
       <div className="container">
 
         {/* Header */}
@@ -191,7 +191,7 @@ export function PricingSection() {
               animate={inView ? { opacity: 1, y: 0 } : {}}
               transition={{ duration: 0.6 }}
             >
-              05 / PREÇOS
+              05 / PRICING
             </motion.p>
           </div>
           <div className="md:col-span-9">
@@ -202,8 +202,8 @@ export function PricingSection() {
               animate={inView ? { opacity: 1, y: 0 } : {}}
               transition={{ duration: 0.85, delay: 0.1, ease: [0.16, 1, 0.3, 1] }}
             >
-              Investimento claro,<br />
-              <span style={{ color: 'rgb(var(--red))' }}>resultado mensurável.</span>
+              Clear investment,<br />
+              <span style={{ color: 'rgb(var(--red))' }}>measurable results.</span>
             </motion.h2>
             <motion.p
               className="font-sans text-paper-dim mt-5 max-w-[50ch]"
@@ -212,19 +212,19 @@ export function PricingSection() {
               animate={inView ? { opacity: 1, y: 0 } : {}}
               transition={{ duration: 0.7, delay: 0.22 }}
             >
-              Sem surpresas. Preços fixos, escopo claro e entrega garantida.
+              No surprises. Fixed pricing, clear scope, and guaranteed delivery.
             </motion.p>
           </div>
         </div>
 
-        {/* Cards — separados por linha fina */}
+        {/* Cards — separated by thin line */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-px bg-white/[0.05]">
           {plans.map((plan, i) => (
             <PlanCard key={plan.id} plan={plan} index={i} />
           ))}
         </div>
 
-        {/* Garantia */}
+        {/* Guarantee */}
         <motion.div
           initial={{ opacity: 0, y: 12 }}
           animate={inView ? { opacity: 1, y: 0 } : {}}
@@ -236,20 +236,20 @@ export function PricingSection() {
           </div>
           <div className="flex-1">
             <p className="font-mono text-[11px] uppercase tracking-widest text-paper mb-1">
-              Garantia de satisfação
+              Satisfaction guarantee
             </p>
             <p className="font-sans text-sm text-paper-dim leading-relaxed">
-              Se não gostar do design nas primeiras 48h, devolvemos 100% da entrada — sem burocracia.
-              Trabalhamos até você ficar satisfeito.
+              If you are not happy with the design within the first 48 hours, we refund 100% of the upfront payment — no hassle.
+              We work until you are satisfied.
             </p>
           </div>
           <div className="shrink-0 text-right hidden sm:block">
             <span className="font-display font-extrabold text-3xl text-red leading-none">100%</span>
-            <p className="font-mono text-[9px] uppercase tracking-widest text-paper-soft/40 mt-1">reembolso</p>
+            <p className="font-mono text-[9px] uppercase tracking-widest text-paper-soft/40 mt-1">refund</p>
           </div>
         </motion.div>
 
-        {/* Urgência + rodapé */}
+        {/* Footer note */}
         <motion.div
           className="flex flex-col sm:flex-row items-center justify-between gap-4 mt-6"
           initial={{ opacity: 0 }}
@@ -259,7 +259,7 @@ export function PricingSection() {
           <div className="flex items-center gap-2">
           </div>
           <p className="font-mono text-[10px] text-paper-soft/25 tracking-wide text-center sm:text-right">
-            Sistemas sob consulta · Parcelamento disponível · 50% entrada + 50% entrega
+            Custom systems on request · Installment plans available · 50% upfront + 50% on delivery
           </p>
         </motion.div>
 

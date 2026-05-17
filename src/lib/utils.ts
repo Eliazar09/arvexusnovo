@@ -5,7 +5,7 @@ export function cn(...inputs: ClassValue[]) {
   return twMerge(clsx(inputs));
 }
 
-export function formatDate(date: string | Date, locale = 'pt-BR') {
+export function formatDate(date: string | Date, locale = 'en-US') {
   return new Intl.DateTimeFormat(locale, {
     year: 'numeric',
     month: 'long',

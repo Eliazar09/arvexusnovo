@@ -16,9 +16,9 @@ interface LayeredTextProps {
 export function LayeredText({
   lines = [
     { top: "\u00A0", bottom: "SITES" },
-    { top: "SITES", bottom: "SISTEMAS" },
-    { top: "SISTEMAS", bottom: "AUTOMAÇÃO" },
-    { top: "AUTOMAÇÃO", bottom: "RESULTADOS" },
+    { top: "SITES", bottom: "SYSTEMS" },
+    { top: "SYSTEMS", bottom: "AUTOMATION" },
+    { top: "AUTOMATION", bottom: "RESULTS" },
     { top: "RESULTADOS", bottom: "ARVEX" },
     { top: "ARVEX", bottom: "\u00A0" },
   ],

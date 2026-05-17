@@ -2,15 +2,15 @@ import Link from 'next/link';
 import { LocalClock } from '@/components/primitives/LocalClock';
 
 const serviceLinks = [
-  { href: '/servicos/sites', label: 'Sites' },
-  { href: '/servicos/sistemas', label: 'Sistemas Web' },
-  { href: '/servicos/automacao', label: 'Automação' },
+  { href: '/servicos/sites', label: 'Websites' },
+  { href: '/servicos/sistemas', label: 'Web Systems' },
+  { href: '/servicos/automacao', label: 'Automation' },
 ];
 
 const agencyLinks = [
-  { href: '/projetos', label: 'Projetos' },
-  { href: '/contato', label: 'Contato' },
-  { href: '/contato#orcamento', label: 'Solicitar orçamento' },
+  { href: '/projetos', label: 'Projects' },
+  { href: '/contato', label: 'Contact' },
+  { href: '/contato#orcamento', label: 'Request a quote' },
 ];
 
 const WA_URL = 'https://wa.me/5595981075842';
@@ -23,19 +23,19 @@ export function Footer() {
       <div className="container">
         {/* Main grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
-          {/* Marca */}
+          {/* Brand */}
           <div className="lg:col-span-1">
             <Link href="/" className="font-display text-3xl font-light text-paper block mb-4">
               Arvex<span className="text-red">.</span>
             </Link>
             <p className="font-sans text-sm text-paper-soft leading-relaxed max-w-[28ch]">
-              Boutique de tecnologia e criação. Sites, sistemas e automação que geram resultado.
+              Technology & design boutique. Websites, systems, and automation that get results.
             </p>
           </div>
 
-          {/* Serviços */}
+          {/* Services */}
           <div>
-            <p className="section-label mb-6">Serviços</p>
+            <p className="section-label mb-6">Services</p>
             <ul className="flex flex-col gap-3">
               {serviceLinks.map((link) => (
                 <li key={link.href}>
@@ -50,9 +50,9 @@ export function Footer() {
             </ul>
           </div>
 
-          {/* Agência */}
+          {/* Agency */}
           <div>
-            <p className="section-label mb-6">Agência</p>
+            <p className="section-label mb-6">Agency</p>
             <ul className="flex flex-col gap-3">
               {agencyLinks.map((link) => (
                 <li key={link.href}>
@@ -67,9 +67,9 @@ export function Footer() {
             </ul>
           </div>
 
-          {/* Contato */}
+          {/* Contact */}
           <div>
-            <p className="section-label mb-6">Contato</p>
+            <p className="section-label mb-6">Contact</p>
             <div className="flex flex-col gap-3">
               <a
                 href={WA_URL}
@@ -132,11 +132,11 @@ export function Footer() {
             <LocalClock className="font-mono text-xs text-paper-soft/40 uppercase tracking-wider" />
           </div>
           <span className="font-mono text-xs text-paper-soft/30 uppercase tracking-wider">
-            Boa Vista–RR, Brasil
+            Miami, FL — United States
           </span>
         </div>
 
-        {/* Wordmark grande */}
+        {/* Large wordmark */}
         <div className="mt-8 overflow-hidden select-none">
           <p
             className="font-display font-light leading-none whitespace-nowrap"

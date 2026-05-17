@@ -5,8 +5,8 @@ export const runtime = 'edge';
 
 export async function GET(request: NextRequest) {
   const { searchParams } = new URL(request.url);
-  const title = searchParams.get('title') ?? 'Sites, Sistemas e Marcas que Vendem';
-  const subtitle = searchParams.get('subtitle') ?? 'Boutique de tecnologia e criação — Boa Vista, BR';
+  const title = searchParams.get('title') ?? 'Websites, Systems & Automation That Get Results';
+  const subtitle = searchParams.get('subtitle') ?? 'Technology & design boutique — Miami, FL';
 
   return new ImageResponse(
     (
@@ -43,7 +43,7 @@ export async function GET(request: NextRequest) {
               fontFamily: 'monospace',
             }}
           >
-            ARV–01 / AGÊNCIA INTEGRADA
+            ARV–01 / INTEGRATED AGENCY
           </span>
         </div>
 
@@ -88,7 +88,7 @@ export async function GET(request: NextRequest) {
             arvexagency.online
           </span>
           <span style={{ fontFamily: 'monospace', fontSize: '11px', color: '#A8A59E', letterSpacing: '0.08em' }}>
-            BOA VISTA, RR · BRASIL
+            MIAMI, FL · USA
           </span>
         </div>
 

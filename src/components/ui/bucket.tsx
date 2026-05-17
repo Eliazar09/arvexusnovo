@@ -6,10 +6,10 @@ import { ShieldCheck, Zap, Users, Sparkles } from 'lucide-react';
 import { useIsMobile } from '@/hooks/use-mobile';
 
 const CHIPS = [
-  { id: 1, title: 'Sites Premium',    description: 'Design exclusivo, zero template',     Icon: ShieldCheck },
-  { id: 2, title: 'Automação',        description: 'WhatsApp e fluxos automáticos',       Icon: Zap        },
-  { id: 3, title: 'Sistemas Web',     description: 'Painéis e portais sob medida',        Icon: Users      },
-  { id: 4, title: '1–5 dias úteis',   description: 'Entrega com padrão premium',          Icon: Sparkles   },
+  { id: 1, title: 'Premium Websites',  description: 'Custom design, zero templates',         Icon: ShieldCheck },
+  { id: 2, title: 'Automation',        description: 'WhatsApp & automated workflows',         Icon: Zap        },
+  { id: 3, title: 'Web Systems',       description: 'Custom dashboards & portals',            Icon: Users      },
+  { id: 4, title: '1–5 business days', description: 'Delivered to a premium standard',       Icon: Sparkles   },
 ];
 
 export function Bucket() {

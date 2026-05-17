@@ -7,50 +7,50 @@ export type FaqItem = {
 export const faq: FaqItem[] = [
   {
     id: '1',
-    question: 'Qual é o prazo médio de entrega?',
+    question: 'How long does delivery take?',
     answer:
-      'Depende do escopo. Sites simples: 7–12 dias. Sites complexos com CMS: 18–28 dias. Automações: 5–15 dias. E-commerce completo: 25–40 dias. Identidade visual: 10–18 dias. Passamos um prazo preciso após o briefing.',
+      'It depends on scope. Simple websites: 7–12 days. Complex sites with CMS: 18–28 days. Automations: 5–15 days. Full e-commerce: 25–40 days. Visual identity: 10–18 days. We give you an exact timeline after the briefing call.',
   },
   {
     id: '2',
-    question: 'Como funciona o processo de pagamento?',
+    question: 'How does payment work?',
     answer:
-      'Trabalhamos com 50% de entrada antes de começar e 50% na entrega. Em projetos acima de R$10k, parcelamos em até 3 vezes sem juros via PIX ou cartão.',
+      'We work with 50% upfront before we start and 50% on delivery. For projects above $1,800, we can split into up to 3 interest-free installments via bank transfer or card.',
   },
   {
     id: '3',
-    question: 'Preciso assinar contrato?',
+    question: 'Do I need to sign a contract?',
     answer:
-      'Sim. Antes de qualquer trabalho, assinamos um contrato que especifica escopo, prazo, forma de pagamento e direitos sobre o entregável. É proteção para os dois lados.',
+      'Yes. Before any work begins, we sign a contract that specifies scope, timeline, payment terms, and deliverable ownership. It protects both sides.',
   },
   {
     id: '4',
-    question: 'O código do site fica comigo?',
+    question: 'Do I own the source code?',
     answer:
-      'Sempre. Ao concluir o projeto, você recebe o repositório completo no GitHub, sem dependências proprietárias ou lock-in de plataforma. O código é seu.',
+      'Always. When the project is done, you receive the full repository on GitHub — no proprietary dependencies, no platform lock-in. The code is yours.',
   },
   {
     id: '5',
-    question: 'Vocês usam inteligência artificial nos projetos?',
+    question: 'Do you use AI in your projects?',
     answer:
-      'Usamos IA como ferramenta de produtividade — para pesquisa, geração de variações e otimização. O design, a estratégia e o código são revisados e construídos por humanos. IA acelera, não substitui julgamento.',
+      'We use AI as a productivity tool — for research, generating variations, and optimization. The design, strategy, and code are reviewed and built by humans. AI accelerates; it does not replace judgment.',
   },
   {
     id: '6',
-    question: 'E o suporte após a entrega?',
+    question: 'What about support after delivery?',
     answer:
-      'Todos os projetos incluem suporte técnico por 30 a 60 dias após a entrega, dependendo do plano. Bugs e ajustes dentro do escopo acordado são corrigidos sem custo adicional.',
+      'All projects include technical support for 30 to 60 days after delivery, depending on the plan. Bugs and adjustments within the agreed scope are fixed at no extra cost.',
   },
   {
     id: '7',
-    question: 'Atendem clientes fora de Boa Vista ou do Brasil?',
+    question: 'Do you work with clients outside the US?',
     answer:
-      'Sim. A maioria dos nossos projetos é conduzida 100% online. Atendemos todo o Brasil e América Latina. Trabalhamos em português, inglês e espanhol.',
+      'Yes. Most of our projects are conducted 100% online. We serve clients across the US, Latin America, and internationally. We work in English, Spanish, and Portuguese.',
   },
   {
     id: '8',
-    question: 'Quanto custa um projeto?',
+    question: 'How much does a project cost?',
     answer:
-      'O investimento varia de acordo com o escopo, complexidade e prazo de cada projeto. Conversamos sobre valores na call de briefing — agende gratuitamente e sem compromisso.',
+      'Investment varies based on scope, complexity, and timeline. We discuss pricing on the briefing call — schedule one for free, no commitment required.',
   },
 ];

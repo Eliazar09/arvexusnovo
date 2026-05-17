@@ -14,10 +14,10 @@ export function LocalClock({ className, showCity = true }: LocalClockProps) {
   useEffect(() => {
     const format = () => {
       const now = new Date();
-      const t = now.toLocaleTimeString('pt-BR', {
+      const t = now.toLocaleTimeString('en-US', {
         hour: '2-digit',
         minute: '2-digit',
-        timeZone: 'America/Boa_Vista',
+        timeZone: 'America/New_York',
       });
       setTime(t);
     };
@@ -31,7 +31,7 @@ export function LocalClock({ className, showCity = true }: LocalClockProps) {
 
   return (
     <span className={cn('font-mono text-xs uppercase tracking-widest', className)}>
-      {showCity && 'BOA VISTA, BR · '}
+      {showCity && 'MIAMI, FL · '}
       {time}
     </span>
   );

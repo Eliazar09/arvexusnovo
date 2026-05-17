@@ -26,30 +26,31 @@ const jetbrains = JetBrains_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.arvexagency.online"),
   title: {
-    default: "Criação de Sites e Automação em Boa Vista RR | Arvex Agency",
+    default: "Websites, Automation & Web Systems | Arvex Agency",
     template: "%s | Arvex Agency",
   },
   description:
-    "Criação de sites profissionais, automação WhatsApp e sistemas web em Boa Vista, Roraima (RR). Projetos modernos entregues em poucos dias.",
+    "Professional websites, WhatsApp automation, and custom web systems — delivered to a premium standard anywhere in the US. Projects launched in days, not months.",
   keywords: [
-    "criação de sites",
-    "automação WhatsApp",
-    "sistemas web",
-    "Boa Vista RR",
-    "Roraima",
-    "agência de tecnologia",
-    "sites profissionais",
+    "website design",
+    "WhatsApp automation",
+    "web systems",
+    "Miami",
+    "United States",
+    "tech agency",
+    "professional websites",
+    "web agency USA",
   ],
   alternates: {
     canonical: "/",
   },
   openGraph: {
-    title: "Arvex Agency — Sites, Sistemas e Automação",
+    title: "Arvex Agency — Websites, Systems & Automation",
     description:
-      "Sites profissionais, automação WhatsApp e sistemas web em Boa Vista RR.",
+      "Professional websites, WhatsApp automation, and web systems delivered anywhere in the US.",
     url: "https://www.arvexagency.online",
     siteName: "Arvex Agency",
-    locale: "pt_BR",
+    locale: "en_US",
     type: "website",
     images: [
       {
@@ -62,31 +63,26 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Arvex Agency — Sites e Automação",
+    title: "Arvex Agency — Websites & Automation",
     description:
-      "Sites profissionais, automação WhatsApp e sistemas web em Boa Vista RR.",
+      "Professional websites, WhatsApp automation, and web systems delivered anywhere in the US.",
     images: ["https://www.arvexagency.online/og"],
   },
 };
 
 const schemaOrg = {
   '@context': 'https://schema.org',
-  '@type': 'LocalBusiness',
+  '@type': 'ProfessionalService',
   name: 'Arvex Agency',
-  description: 'Boutique de tecnologia em Boa Vista, Roraima. Sites profissionais, automação de WhatsApp e sistemas web.',
+  description: 'Technology & design boutique based in Miami, FL. Professional websites, WhatsApp automation, and custom web systems.',
   url: 'https://www.arvexagency.online',
   telephone: '+55-95-9-8107-5842',
   email: 'arvexagency@outlook.com',
   address: {
     '@type': 'PostalAddress',
-    addressLocality: 'Boa Vista',
-    addressRegion: 'RR',
-    addressCountry: 'BR',
-  },
-  geo: {
-    '@type': 'GeoCoordinates',
-    latitude: 2.8235,
-    longitude: -60.6758,
+    addressLocality: 'Miami',
+    addressRegion: 'FL',
+    addressCountry: 'US',
   },
   openingHoursSpecification: [
     {
@@ -96,15 +92,15 @@ const schemaOrg = {
       closes: '18:00',
     },
   ],
-  priceRange: 'R$250–R$699/mês',
-  currenciesAccepted: 'BRL',
-  paymentAccepted: 'Pix, Cartão, Transferência',
+  priceRange: '$45–$127/mo',
+  currenciesAccepted: 'USD',
+  paymentAccepted: 'Credit Card, Bank Transfer, PayPal',
   areaServed: {
     '@type': 'Country',
-    name: 'Brasil',
+    name: 'United States',
   },
   sameAs: [
-    'https://instagram.com/arvexbr',
+    'https://instagram.com/arvexagency',
     'https://linkedin.com/company/arvexbr',
   ],
 };
@@ -112,7 +108,7 @@ const schemaOrg = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html
-      lang="pt-BR"
+      lang="en"
       className={`dark ${fraunces.variable} ${manrope.variable} ${jetbrains.variable}`}
     >
       <head>
@@ -126,7 +122,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           href="#main-content"
           className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[9999] focus:px-4 focus:py-2 focus:bg-red focus:text-paper focus:text-sm"
         >
-          Pular para conteúdo
+          Skip to content
         </a>
         {children}
       </body>

@@ -35,7 +35,7 @@ function ProjectRow({ project, index }: { project: typeof projects[0]; index: nu
         onMouseLeave={() => setHovered(false)}
         onMouseMove={handleMouseMove}
       >
-        {/* Linha vermelha hover */}
+        {/* Red line hover */}
         <motion.span
           className="absolute left-0 top-0 w-px bg-red"
           initial={{ height: 0 }}
@@ -43,12 +43,12 @@ function ProjectRow({ project, index }: { project: typeof projects[0]; index: nu
           transition={{ duration: 0.4, ease: [0.16, 1, 0.3, 1] }}
         />
 
-        {/* Número */}
+        {/* Number */}
         <span className="font-mono text-[11px] text-paper-soft/25 w-10 shrink-0">
           {String(index + 1).padStart(2, '0')}
         </span>
 
-        {/* Título */}
+        {/* Title */}
         <div className="flex-1 flex items-center gap-6">
           <motion.h3
             className="font-display font-light text-paper leading-none"
@@ -59,7 +59,7 @@ function ProjectRow({ project, index }: { project: typeof projects[0]; index: nu
             {project.title}
           </motion.h3>
 
-          {/* Tags + resultado */}
+          {/* Tags + result */}
           <div className="hidden md:flex items-center gap-2 ml-4">
             {project.tags.slice(0, 2).map((tag) => (
               <span
@@ -80,7 +80,7 @@ function ProjectRow({ project, index }: { project: typeof projects[0]; index: nu
           </div>
         </div>
 
-        {/* Ano + ícone */}
+        {/* Year + icon */}
         <div className="flex items-center gap-4 shrink-0">
           <span className="font-mono text-[11px] text-paper-soft/25">{project.year}</span>
           <motion.div
@@ -92,7 +92,7 @@ function ProjectRow({ project, index }: { project: typeof projects[0]; index: nu
           </motion.div>
         </div>
 
-        {/* Preview image — aparece no hover */}
+        {/* Preview image — appears on hover */}
         <motion.div
           className="absolute right-16 pointer-events-none z-20 w-[220px] aspect-video overflow-hidden rounded-sm shadow-[0_20px_60px_rgb(0_0_0_/_0.6)]"
           style={{ top: Math.min(Math.max(mouseY - 60, 0), 40) }}
@@ -126,10 +126,10 @@ export function ProjectsGrid() {
         <div className="flex items-end justify-between mb-16 gap-8">
           <div>
             <Reveal>
-              <p className="section-label mb-4">04 / PROJETOS</p>
+              <p className="section-label mb-4">04 / PROJECTS</p>
             </Reveal>
             <SplitReveal
-              text="Trabalho selecionado."
+              text="Selected work."
               as="h2"
               delay={0.1}
               stagger={0.05}
@@ -142,12 +142,12 @@ export function ProjectsGrid() {
               href="/projetos"
               className="font-mono text-xs uppercase tracking-widest text-paper-soft/40 hover:text-paper transition-colors duration-300 flex items-center gap-2"
             >
-              Ver todos <ArrowUpRight size={12} />
+              View all <ArrowUpRight size={12} />
             </Link>
           </Reveal>
         </div>
 
-        {/* Lista de projetos */}
+        {/* Project list */}
         <div>
           <div className="border-t border-white/[0.06]" />
           {projects.map((project, i) => (
@@ -161,7 +161,7 @@ export function ProjectsGrid() {
             href="/projetos"
             className="inline-flex items-center gap-2 font-mono text-xs uppercase tracking-widest text-paper-soft/40 hover:text-paper transition-colors"
           >
-            Ver todos os projetos <ArrowUpRight size={12} />
+            View all projects <ArrowUpRight size={12} />
           </Link>
         </Reveal>
       </div>

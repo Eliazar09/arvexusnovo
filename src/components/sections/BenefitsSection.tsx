@@ -4,7 +4,7 @@ import { motion, useInView } from 'motion/react';
 import { useRef } from 'react';
 import { SplitReveal, Reveal } from '@/components/primitives/RevealText';
 
-/* ── Visual 1: Crescimento de visitantes ── */
+/* ── Visual 1: Visitor growth ── */
 function VisualGrowth() {
   const ref = useRef<SVGSVGElement>(null);
   const isInView = useInView(ref, { once: true, margin: '-10% 0px' });
@@ -21,7 +21,7 @@ function VisualGrowth() {
       {/* Stat top-left */}
       <div className="flex items-start justify-between">
         <div>
-          <p className="font-mono text-[10px] uppercase tracking-widest text-white/30 mb-1">Visitantes / mês</p>
+          <p className="font-mono text-[10px] uppercase tracking-widest text-white/30 mb-1">Visitors / month</p>
           <motion.p
             className="font-display text-3xl font-light text-white leading-none"
             initial={{ opacity: 0, y: 8 }}
@@ -33,7 +33,7 @@ function VisualGrowth() {
         </div>
         <div className="flex items-center gap-1.5 bg-[#e63946]/10 border border-[#e63946]/20 px-2 py-1 rounded-full">
           <span className="w-1.5 h-1.5 rounded-full bg-[#e63946]" />
-          <span className="font-mono text-[9px] uppercase tracking-widest text-[#e63946]">crescimento</span>
+          <span className="font-mono text-[9px] uppercase tracking-widest text-[#e63946]">growth</span>
         </div>
       </div>
 
@@ -87,16 +87,16 @@ function VisualGrowth() {
   );
 }
 
-/* ── Visual 2: Chat automático WhatsApp ── */
+/* ── Visual 2: Automatic WhatsApp chat ── */
 function VisualChat() {
   const ref = useRef<HTMLDivElement>(null);
   const isInView = useInView(ref, { once: true, margin: '-10% 0px' });
 
   const messages = [
-    { from: 'client', text: 'Olá! Gostaria de agendar.', delay: 0.2 },
-    { from: 'bot',    text: '✓ Qual serviço você precisa?', delay: 0.5 },
-    { from: 'client', text: 'Um site profissional.', delay: 0.8 },
-    { from: 'bot',    text: '✓ Confirmado! Retorno em breve.', delay: 1.1 },
+    { from: 'client', text: 'Hi! I would like to book an appointment.', delay: 0.2 },
+    { from: 'bot',    text: '✓ What service do you need?', delay: 0.5 },
+    { from: 'client', text: 'A professional website.', delay: 0.8 },
+    { from: 'bot',    text: '✓ Confirmed! We will be in touch shortly.', delay: 1.1 },
   ];
 
   return (
@@ -177,10 +177,10 @@ function VisualBrowser() {
           </div>
           <div className="flex gap-2 mt-1">
             <div className="h-6 bg-[#e63946]/80 rounded px-3 flex items-center">
-              <span className="font-mono text-[7px] text-white uppercase tracking-widest">Agendar →</span>
+              <span className="font-mono text-[7px] text-white uppercase tracking-widest">Schedule →</span>
             </div>
             <div className="h-6 border border-white/[0.12] rounded px-3 flex items-center">
-              <span className="font-mono text-[7px] text-white/40 uppercase tracking-widest">Projetos</span>
+              <span className="font-mono text-[7px] text-white/40 uppercase tracking-widest">Projects</span>
             </div>
           </div>
         </div>
@@ -251,10 +251,10 @@ export function BenefitsSection() {
         {/* Heading */}
         <div className="mb-16">
           <Reveal>
-            <p className="section-label mb-4">POR QUE INVESTIR</p>
+            <p className="section-label mb-4">WHY INVEST</p>
           </Reveal>
           <SplitReveal
-            text="Site ou automação"
+            text="A website or automation"
             as="h2"
             delay={0.08}
             stagger={0.05}
@@ -262,7 +262,7 @@ export function BenefitsSection() {
             style={{ fontSize: 'var(--fs-h2)' }}
           />
           <SplitReveal
-            text="multiplicam seus clientes."
+            text="multiplies your clients."
             as="h2"
             delay={0.22}
             stagger={0.04}
@@ -271,9 +271,9 @@ export function BenefitsSection() {
           />
           <Reveal delay={0.4}>
             <p className="font-sans text-paper-dim mt-6 max-w-[55ch]">
-              Negócios com presença digital profissional atraem até 3× mais clientes
-              que concorrentes sem site — e automações reduzem em até 70% o tempo
-              gasto com tarefas repetitivas.
+              Businesses with a professional digital presence attract up to 3× more clients
+              than competitors without a website — and automations reduce time spent on
+              repetitive tasks by up to 70%.
             </p>
           </Reveal>
         </div>
@@ -283,22 +283,22 @@ export function BenefitsSection() {
           <BenefitCard
             visual={<VisualGrowth />}
             accentColor="#e63946"
-            title="Mais clientes, todo dia"
-            description="Um site profissional aparece no Google 24h por dia e atrai clientes enquanto você trabalha — ou dorme."
+            title="More clients, every day"
+            description="A professional website shows up on Google 24 hours a day and attracts clients while you work — or sleep."
             delay={0}
           />
           <BenefitCard
             visual={<VisualChat />}
             accentColor="#25d366"
-            title="Atendimento automático"
-            description="Com automação no WhatsApp, você confirma agendamentos e responde perguntas sem precisar digitar uma palavra."
+            title="Automatic customer support"
+            description="With WhatsApp automation, you confirm bookings and answer questions without typing a single word."
             delay={0.1}
           />
           <BenefitCard
             visual={<VisualBrowser />}
             accentColor="#10b981"
-            title="Primeira impressão perfeita"
-            description="Seu site é o cartão de visitas digital. Um design profissional gera confiança antes mesmo do primeiro contato."
+            title="A perfect first impression"
+            description="Your website is your digital business card. A professional design builds trust before anyone picks up the phone."
             delay={0.2}
           />
         </div>

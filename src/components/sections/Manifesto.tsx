@@ -22,32 +22,32 @@ export function Manifesto() {
             </Reveal>
           </div>
 
-          {/* Texto */}
+          {/* Text */}
           <div className="md:col-span-9">
             <Reveal delay={0.15}>
               <blockquote
                 className="font-display font-light italic leading-tight"
                 style={{ fontSize: 'var(--fs-h2)' }}
               >
-                <WaveText text="Acreditamos que tecnologia bem-feita é " className="text-paper-dim" />
+                <WaveText text="We believe technology done right is " className="text-paper-dim" />
                 <WaveText
-                  text="invisível"
+                  text="invisible"
                   style={{ color: 'rgb(var(--paper))', fontVariationSettings: '"SOFT" 100, "opsz" 144' }}
                 />
-                <WaveText text=" e marca bem-feita é " className="text-paper-dim" />
+                <WaveText text=" and a brand done right is " className="text-paper-dim" />
                 <WaveText
-                  text="inevitável."
+                  text="inevitable."
                   style={{ color: 'rgb(var(--red))', fontVariationSettings: '"SOFT" 100, "opsz" 144' }}
                 />
                 <br />
                 <WaveText
-                  text="Construímos as duas coisas, no mesmo lugar, com o mesmo cuidado."
+                  text="We build both, in one place, with the same care."
                   className="text-paper-dim"
                 />
               </blockquote>
             </Reveal>
 
-            {/* Wave divider interativo */}
+            {/* Interactive wave divider */}
             <Reveal delay={0.3}>
               <div className="flex mt-16 text-paper/20">
                 <WavePath />

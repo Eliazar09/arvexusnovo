@@ -19,14 +19,14 @@ export function ServiceCard({ service, className }: ServiceCardProps) {
         'group relative flex flex-col border border-white/[0.06] p-8 transition-all duration-500 hover:border-red-deep/50',
         className
       )}
-      data-cursor-label="ver serviço"
+      data-cursor-label="view service"
     >
-      {/* Número */}
+      {/* Number */}
       <span className="font-mono text-5xl font-light text-paper-soft/10 group-hover:text-red/20 transition-colors duration-500 leading-none mb-8 select-none">
         {service.number}
       </span>
 
-      {/* Título */}
+      {/* Title */}
       <h3 className="font-display text-2xl md:text-3xl font-light text-paper mb-3 leading-tight">
         {service.title}
       </h3>
@@ -48,7 +48,7 @@ export function ServiceCard({ service, className }: ServiceCardProps) {
 
       {/* Link */}
       <div className="flex items-center gap-2 font-mono text-xs uppercase tracking-widest text-red group-hover:gap-3 transition-all duration-300">
-        Saber mais
+        Learn more
         <ArrowRight size={12} />
       </div>
 

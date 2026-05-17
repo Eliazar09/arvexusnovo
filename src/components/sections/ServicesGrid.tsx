@@ -20,14 +20,14 @@ function ServiceRow({ service, index }: { service: typeof services[0]; index: nu
       style={{ backgroundColor: sectionBg[index] }}
     >
       <div className="container grid grid-cols-1 md:grid-cols-12 gap-10 md:gap-16 items-start">
-        {/* Número */}
+        {/* Number */}
         <div className="md:col-span-1 pt-2">
           <span className="font-mono text-[10px] uppercase tracking-widest text-white/20">
             {service.number}
           </span>
         </div>
 
-        {/* Título grande */}
+        {/* Large title */}
         <div className="md:col-span-4">
           <motion.h3
             className="font-display font-light leading-[0.88] uppercase tracking-tight text-paper"
@@ -42,7 +42,7 @@ function ServiceRow({ service, index }: { service: typeof services[0]; index: nu
           </motion.h3>
         </div>
 
-        {/* Conteúdo */}
+        {/* Content */}
         <div className="md:col-span-7 flex flex-col gap-8">
           <motion.p
             className="font-sans text-paper-dim leading-relaxed"
@@ -77,7 +77,7 @@ function ServiceRow({ service, index }: { service: typeof services[0]; index: nu
               href={`/servicos/${service.slug}`}
               className="inline-flex items-center gap-3 font-mono text-xs uppercase tracking-widest text-red group"
             >
-              Ver detalhes
+              View details
               <ArrowRight size={12} className="group-hover:translate-x-1.5 transition-transform duration-300" />
             </Link>
           </motion.div>
@@ -94,10 +94,10 @@ export function ServicesGrid() {
       <div className="section border-b border-white/[0.06]">
         <div className="container">
           <Reveal>
-            <p className="section-label mb-4">O QUE FAZEMOS</p>
+            <p className="section-label mb-4">WHAT WE DO</p>
           </Reveal>
           <div id="services-title">
-            {['Três', 'serviços.', 'Uma', 'equipe.'].map((word, i) => (
+            {['Three', 'services.', 'One', 'team.'].map((word, i) => (
               <SplitReveal
                 key={word}
                 text={word}
@@ -112,7 +112,7 @@ export function ServicesGrid() {
         </div>
       </div>
 
-      {/* Serviços */}
+      {/* Services */}
       {services.map((service, i) => (
         <ServiceRow key={service.slug} service={service} index={i} />
       ))}

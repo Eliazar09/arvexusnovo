@@ -7,10 +7,10 @@ export function FAQ() {
     <section className="section border-b border-white/[0.06]" aria-labelledby="faq-title">
       <div className="container">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16">
-          {/* Esquerda */}
+          {/* Left */}
           <div className="lg:col-span-4">
             <Reveal>
-              <p className="section-label mb-4">07 / DÚVIDAS</p>
+              <p className="section-label mb-4">07 / FAQ</p>
             </Reveal>
             <Reveal delay={0.1}>
               <h2
@@ -18,14 +18,14 @@ export function FAQ() {
                 id="faq-title"
                 style={{ fontSize: 'var(--fs-h2)' }}
               >
-                Perguntas
+                Frequently
                 <br />
-                <em className="italic text-paper-dim">frequentes.</em>
+                <em className="italic text-paper-dim">asked questions.</em>
               </h2>
             </Reveal>
           </div>
 
-          {/* Direita — accordion */}
+          {/* Right — accordion */}
           <div className="lg:col-span-8">
             <Reveal delay={0.15}>
               <Accordion items={faq} />
